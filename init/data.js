@@ -11,6 +11,7 @@ const sampleListings = [
     location: "Malibu",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Modern Loft in Downtown",
@@ -24,6 +25,7 @@ const sampleListings = [
     location: "New York City",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Mountain Retreat",
@@ -37,6 +39,7 @@ const sampleListings = [
     location: "Aspen",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Historic Villa in Tuscany",
@@ -50,6 +53,7 @@ const sampleListings = [
     location: "Florence",
     country: "Italy",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Secluded Treehouse Getaway",
@@ -63,6 +67,7 @@ const sampleListings = [
     location: "Portland",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Beachfront Paradise",
@@ -76,6 +81,7 @@ const sampleListings = [
     location: "Cancun",
     country: "Mexico",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Rustic Cabin by the Lake",
@@ -89,6 +95,7 @@ const sampleListings = [
     location: "Lake Tahoe",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Luxury Penthouse with City Views",
@@ -102,6 +109,7 @@ const sampleListings = [
     location: "Los Angeles",
     country: "United States",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Ski-In/Ski-Out Chalet",
@@ -115,6 +123,7 @@ const sampleListings = [
     location: "Verbier",
     country: "Switzerland",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Safari Lodge in the Serengeti",
@@ -128,6 +137,7 @@ const sampleListings = [
     location: "Serengeti National Park",
     country: "Tanzania",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Historic Canal House",
@@ -141,6 +151,7 @@ const sampleListings = [
     location: "Amsterdam",
     country: "Netherlands",
     category: "Iconic Cities",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Private Island Retreat",
@@ -154,6 +165,7 @@ const sampleListings = [
     location: "Fiji",
     country: "Fiji",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Charming Cottage in the Cotswolds",
@@ -167,6 +179,7 @@ const sampleListings = [
     location: "Cotswolds",
     country: "United Kingdom",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Historic Brownstone in Boston",
@@ -180,6 +193,7 @@ const sampleListings = [
     location: "Boston",
     country: "United States",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Beachfront Bungalow in Bali",
@@ -193,6 +207,7 @@ const sampleListings = [
     location: "Bali",
     country: "Indonesia",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Mountain View Cabin in Banff",
@@ -206,6 +221,7 @@ const sampleListings = [
     location: "Banff",
     country: "Canada",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Art Deco Apartment in Miami",
@@ -219,6 +235,7 @@ const sampleListings = [
     location: "Miami",
     country: "United States",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Tropical Villa in Phuket",
@@ -232,6 +249,7 @@ const sampleListings = [
     location: "Phuket",
     country: "Thailand",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Historic Castle in Scotland",
@@ -245,6 +263,7 @@ const sampleListings = [
     location: "Scottish Highlands",
     country: "United Kingdom",
     category: "Rooms",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Desert Oasis in Dubai",
@@ -258,6 +277,7 @@ const sampleListings = [
     location: "Dubai",
     country: "United Arab Emirates",
     category: "Mountains",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Rustic Log Cabin in Montana",
@@ -271,6 +291,7 @@ const sampleListings = [
     location: "Montana",
     country: "United States",
     category: "Mountains",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Beachfront Villa in Greece",
@@ -284,6 +305,7 @@ const sampleListings = [
     location: "Mykonos",
     country: "Greece",
     category: "Mountains",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Eco-Friendly Treehouse Retreat",
@@ -297,6 +319,7 @@ const sampleListings = [
     location: "Costa Rica",
     country: "Costa Rica",
     category: "Mountains",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Historic Cottage in Charleston",
@@ -310,6 +333,7 @@ const sampleListings = [
     location: "Charleston",
     country: "United States",
     category: "Mountains",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Modern Apartment in Tokyo",
@@ -323,6 +347,7 @@ const sampleListings = [
     location: "Tokyo",
     country: "Japan",
     category: "Castles",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Lakefront Cabin in New Hampshire",
@@ -336,6 +361,7 @@ const sampleListings = [
     location: "New Hampshire",
     country: "United States",
     category: "Castles",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Luxury Villa in the Maldives",
@@ -349,6 +375,7 @@ const sampleListings = [
     location: "Maldives",
     country: "Maldives",
     category: "Castles",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Ski Chalet in Aspen",
@@ -362,6 +389,7 @@ const sampleListings = [
     location: "Aspen",
     country: "United States",
     category: "Castles",
+    owner: "6917231dd4d6b4493e90fdda"
   },
   {
     title: "Secluded Beach House in Costa Rica",
@@ -375,6 +403,7 @@ const sampleListings = [
     location: "Costa Rica",
     country: "Costa Rica",
     category: "Castles",
+    owner: "6917231dd4d6b4493e90fdda"
   },
 ];
 
